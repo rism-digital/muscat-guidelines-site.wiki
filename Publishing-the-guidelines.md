@@ -11,5 +11,5 @@ The English guidelines are edited locally and then pushed to GitHub. For these u
 <img width="444" height="266" alt="image" src="https://github.com/user-attachments/assets/aca791ad-959e-4f18-b3e5-d4947ed3755f" />
 
 3. The action will be called `Main deployment` but as long as it says `staging`, the changes are only visible on the staging site.
-<img width="896" height="90" alt="image" src="https://github.com/user-attachments/assets/783892da-77e6-471d-bb94-4a813b4645e9" />
+<img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/783892da-77e6-471d-bb94-4a813b4645e9" />
 
