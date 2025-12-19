@@ -13,3 +13,6 @@ The English guidelines are edited locally and then pushed to GitHub. For these u
 3. The action will be called `Main deployment` but as long as it says `staging`, the changes are only visible on the staging site.
 <img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/783892da-77e6-471d-bb94-4a813b4645e9" />
 
+4. After a few minutes, the changes will be visible.
+
+5. To publish changes to the live page, repeat step 2 but select `Branch: main`. 
