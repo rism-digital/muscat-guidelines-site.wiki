@@ -16,3 +16,7 @@ The English guidelines are edited locally and then pushed to GitHub. For these u
 4. After a few minutes, the changes will be visible.
 
 5. To publish changes to the live page, repeat step 2 but select `Branch: main`. 
+
+## Updating the Latest Changes block 
+
+The file is called `changes`. Add the newest changes to the top. An exact day (April 17) might be useful for currency but this may be removed later (April). The first line of the file **must** be blank, otherwise it will display as code.
