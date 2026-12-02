@@ -2,13 +2,15 @@ The English guidelines are edited locally and then pushed to GitHub. For these u
 
 
 
-1. Go to [Actions and make sure Main deployment](https://github.com/rism-digital/muscat-guidelines-site/actions/workflows/main.yml) is selected. The message `This workflow has a workflow_dispatch event trigger.` refers to the updates that GitHub received.
-<img width="500" height="155" alt="image" src="https://github.com/user-attachments/assets/06966601-79dc-489d-b66e-7a97dbb1cbf2" />
+1. Go to [Actions and make sure Main deployment](https://github.com/rism-digital/muscat-guidelines-site/actions/workflows/main.yml) is selected. 
+<img width="1320" height="224" alt="image" src="https://github.com/user-attachments/assets/94d775d3-0057-4dfb-b83b-24f60bd62bfb" />
 
 
-2. Under the `Run workflow` selector, make sure to select `Use workflow from Branch: staging`, then click `Run workflow`.
 
-<img width="444" height="266" alt="image" src="https://github.com/user-attachments/assets/aca791ad-959e-4f18-b3e5-d4947ed3755f" />
+2. Click the green `Run workflow` button. Under `Use workflow from`, make sure to select `staging`, then click `Run workflow`.
+
+<img width="481" height="300" alt="image" src="https://github.com/user-attachments/assets/e09df439-8406-4cd5-ab7f-999832847113" />
+
 
 3. The action will be called `Main deployment` but as long as it says `staging`, the changes are only visible on the staging site.
 <img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/783892da-77e6-471d-bb94-4a813b4645e9" />
