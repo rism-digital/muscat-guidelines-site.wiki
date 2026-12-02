@@ -3,7 +3,7 @@ The English guidelines are edited locally and then pushed to GitHub. For these u
 
 
 1. Go to [Actions and make sure Main deployment](https://github.com/rism-digital/muscat-guidelines-site/actions/workflows/main.yml) is selected. 
-<img width="1320" height="224" alt="image" src="https://github.com/user-attachments/assets/94d775d3-0057-4dfb-b83b-24f60bd62bfb" />
+<img width="500" height="155" alt="image" src="https://github.com/user-attachments/assets/94d775d3-0057-4dfb-b83b-24f60bd62bfb" />
 
 
 
