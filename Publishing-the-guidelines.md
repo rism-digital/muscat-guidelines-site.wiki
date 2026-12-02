@@ -1,9 +1,8 @@
-The English guidelines are edited locally and then pushed to GitHub. For these updates to appear on the guidelines-stage site:
+The English guidelines are edited directly in GitHub, or locally and then pushed to GitHub (i.e., CrowdIn is not used for the English guidelines). For these updates to appear on the guidelines-stage site:
 
 
-
-1. Go to [Actions and make sure Main deployment](https://github.com/rism-digital/muscat-guidelines-site/actions/workflows/main.yml) is selected. 
-<img width="500" height="155" alt="image" src="https://github.com/user-attachments/assets/94d775d3-0057-4dfb-b83b-24f60bd62bfb" />
+1. On muscat-guidelines-site, go to [Actions and make sure Main deployment](https://github.com/rism-digital/muscat-guidelines-site/actions/workflows/main.yml) is selected. 
+<img width="800" height="136" alt="image" src="https://github.com/user-attachments/assets/94d775d3-0057-4dfb-b83b-24f60bd62bfb" />  
 
 
 
@@ -17,7 +16,7 @@ The English guidelines are edited locally and then pushed to GitHub. For these u
 
 4. After a few minutes, the changes will be visible.
 
-5. To publish changes to the live page, repeat step 2 but select `Branch: main`. 
+5. To publish changes to the live page, repeat step 2 but select `main`. 
 
 ## Updating the Latest Changes block 
 
